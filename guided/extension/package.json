@@ -1,0 +1,56 @@
+{
+  "name": "spec-kit-guided",
+  "displayName": "Spec Kit Guided",
+  "description": "Desenvolvimento colaborativo orientado por especificações, tutoria e revisão sem execução autônoma.",
+  "version": "0.2.0",
+  "publisher": "local-guided",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "main": "./extension.js",
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onView:specKitGuided.session",
+    "onCommand:specKitGuided.open"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": false
+    },
+    "virtualWorkspaces": {
+      "supported": false
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "specKitGuided.open",
+        "title": "Spec Kit Guided: Abrir painel"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "specKitGuided",
+          "title": "Spec Kit Guided",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "specKitGuided": [
+        {
+          "id": "specKitGuided.session",
+          "name": "Desenvolvimento guiado",
+          "type": "webview"
+        }
+      ]
+    }
+  }
+}
